@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ef">
+<meta name="description" content="100 practical prompts for stronger AI-assisted design, engineering, debugging and product execution.">
+<title>The 100-Prompt Design & Code Intelligence Pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f4ef;--surface:#fffefa;--ink:#191a17;--muted:#77786f;--line:#deded5;--lime:#c8d96d;--lime-dark:#8b9b35;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace;--side:260px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}button,input{font:inherit}button{cursor:pointer}.shell{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);padding:30px 22px 24px;border-right:1px solid var(--line);background:#f8f7f2;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;margin-bottom:38px}.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font:500 15px var(--mono)}.brand-name{font-size:13px;font-weight:700;letter-spacing:-.3px}.brand-sub{font:9px var(--mono);color:var(--muted);margin-top:3px;letter-spacing:.6px}.nav-label,.eyebrow{font:10px var(--mono);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}.nav-label{margin:0 0 12px 9px}.nav{display:grid;gap:3px}.nav a{display:flex;align-items:center;gap:11px;padding:10px 11px;text-decoration:none;color:#55564f;font-size:12px;border-radius:7px;transition:background .18s,color .18s}.nav a:hover,.nav a.active{background:#eaece0;color:var(--ink)}.nav-num{font:10px var(--mono);color:#929389;width:19px}.sidebar-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:18px}.progress-row{display:flex;justify-content:space-between;font:10px var(--mono);color:var(--muted);margin-bottom:9px}.progress{height:3px;background:#e4e4dc;border-radius:4px;overflow:hidden}.progress span{display:block;width:0;height:100%;background:var(--lime-dark);transition:width .25s}.side-note{font-size:10px;color:var(--muted);line-height:1.6;margin-top:13px}.main{margin-left:var(--side);max-width:1180px;padding:0 7.2% 90px}.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(245,244,239,.92);backdrop-filter:blur(14px);z-index:4}.crumb{font:10px var(--mono);letter-spacing:.6px;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:9px}.search-wrap{position:relative}.search{width:190px;height:34px;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:0 11px 0 31px;font-size:11px;outline:none}.search:focus{border-color:#a6b45a;box-shadow:0 0 0 3px #c8d96d33}.search-icon{position:absolute;left:11px;top:9px;color:#8b8c83;font-size:12px}.small-btn{height:34px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-size:10px;color:#55564f}.small-btn:hover{border-color:#a6b45a;color:var(--ink)}.hero{padding:76px 0 62px;border-bottom:1px solid var(--line);position:relative}.hero:after{content:"100";position:absolute;right:0;top:60px;font:clamp(100px,17vw,210px)/1 var(--serif);color:#e9e9df;z-index:-1;letter-spacing:-10px}.hero .eyebrow{margin-bottom:23px}.hero h1{font:clamp(46px,6.3vw,82px)/.99 var(--serif);letter-spacing:-2.3px;margin:0;max-width:760px}.hero h1 em{font-style:normal;color:#7e8d37}.hero-copy{font-size:14px;line-height:1.8;color:#65665e;max-width:550px;margin:25px 0 30px}.hero-meta{display:flex;gap:28px;flex-wrap:wrap}.meta-item{font:10px var(--mono);color:var(--muted)}.meta-item strong{color:var(--ink);font-weight:500}.intro{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:45px 0 58px;border-bottom:1px solid var(--line)}.intro h2{font:27px/1.1 var(--serif);margin:10px 0}.intro p{font-size:12px;line-height:1.8;color:#686960;margin:0}.workflow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}.step{border-top:2px solid var(--lime-dark);padding-top:10px}.step b{font:10px var(--mono);color:var(--muted)}.step span{display:block;font-size:10px;line-height:1.5;margin-top:7px}.library-head{padding:68px 0 28px;display:flex;justify-content:space-between;align-items:end;gap:20px}.library-head h2{font:40px/1 var(--serif);margin:9px 0 0;letter-spacing:-.8px}.library-head p{font-size:11px;color:var(--muted);margin:10px 0 0}.filter-count{font:10px var(--mono);color:var(--muted);white-space:nowrap}.category{border-top:1px solid var(--line);padding:30px 0 35px;scroll-margin-top:90px}.cat-head{display:grid;grid-template-columns:55px 1fr auto;align-items:start;gap:15px;margin-bottom:23px}.cat-no{font:12px var(--mono);color:var(--lime-dark);padding-top:7px}.cat-title{font:27px/1.1 var(--serif);margin:0}.cat-desc{font-size:11px;color:var(--muted);margin:7px 0 0}.cat-count{font:10px var(--mono);color:var(--muted);padding-top:8px}.prompts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.prompt{background:var(--surface);border:1px solid #e6e5dc;border-radius:8px;padding:17px 17px 15px;min-height:145px;display:flex;flex-direction:column;transition:border-color .18s,transform .18s,box-shadow .18s}.prompt:hover{border-color:#b9c77a;transform:translateY(-2px);box-shadow:0 7px 20px #20201009}.prompt-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.prompt-id{font:9px var(--mono);letter-spacing:.7px;color:#929389}.copy{border:0;background:transparent;color:#929389;font-size:10px;padding:3px 0 3px 8px}.copy:hover{color:var(--lime-dark)}.prompt p{font-size:11.5px;line-height:1.7;color:#41423c;margin:0;flex:1}.prompt.copied{border-color:var(--lime-dark)}.empty{display:none;padding:35px;text-align:center;color:var(--muted);font-size:12px}.footer{border-top:1px solid var(--line);padding:28px 0 0;margin-top:35px;display:flex;justify-content:space-between;gap:20px;font:9px var(--mono);color:var(--muted)}.mobile-menu{display:none}
+@media(max-width:900px){:root{--side:220px}.main{padding:0 5% 70px}.sidebar{padding:24px 15px}.hero{padding-top:60px}.intro{gap:25px}.workflow{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:680px){:root{--side:0px}.sidebar{display:none}.main{margin:0;padding:0 20px 55px}.topbar{height:62px}.crumb{font-size:9px}.search{width:145px}.small-btn{padding:0 9px}.hero{padding:58px 0 45px}.hero:after{top:45px;right:-5px;font-size:125px}.hero h1{font-size:53px}.hero-copy{font-size:13px}.intro{grid-template-columns:1fr;gap:28px;padding:35px 0 42px}.workflow{grid-template-columns:repeat(2,1fr)}.library-head{padding:52px 0 22px}.library-head h2{font-size:34px}.prompts{grid-template-columns:1fr}.prompt{min-height:0}.cat-head{grid-template-columns:35px 1fr auto;gap:8px}.cat-title{font-size:24px}.footer{flex-direction:column}.nav-mobile{display:block}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+ <div class="brand"><div class="brand-mark">Y.</div><div><div class="brand-name">YAZONIS / FIELD NOTES</div><div class="brand-sub">DESIGN & ENGINEERING</div></div></div>
+ <div class="nav-label">THE LIBRARY</div>
+ <nav class="nav" id="sideNav"></nav>
+ <div class="sidebar-bottom"><div class="progress-row"><span>LIBRARY PROGRESS</span><span id="progressText">0 / 100</span></div><div class="progress"><span id="progressBar"></span></div><div class="side-note">A working reference for more deliberate AI-assisted work. Copy a prompt, adapt it, then verify the result.</div></div>
+</aside>
+<main class="main">
+ <header class="topbar"><div class="crumb">YAZONIS / <span style="color:var(--ink)">PROMPT LIBRARY</span></div><div class="top-actions"><div class="search-wrap"><span class="search-icon">⌕</span><input class="search" id="search" type="search" placeholder="Find a prompt…" aria-label="Search prompts"></div><button class="small-btn" id="copyAll">Copy all</button></div></header>
+ <section class="hero">
+  <div class="eyebrow">A PRACTICAL PROMPT LIBRARY &nbsp; / &nbsp; EDITION 01</div>
+  <h1>The 100-Prompt<br><em>Design & Code</em><br>Intelligence Pack.</h1>
+  <p class="hero-copy">A structured set of prompts for turning AI assistants into more disciplined project analysts, art directors, engineers, and reviewers. Less guesswork. Better decisions. Work you can actually verify.</p>
+  <div class="hero-meta"><div class="meta-item"><strong>10</strong> CATEGORIES</div><div class="meta-item"><strong>100</strong> PROMPTS</div><div class="meta-item"><strong>01</strong> STANDARD — VERIFY THE WORK</div></div>
+ </section>
+ <section class="intro">
+  <div><div class="eyebrow">01 / METHOD</div><h2>Better inputs.<br>Better decisions.</h2><p>These prompts are designed to be adapted to a real project—not pasted blindly. Give the assistant the relevant repository, files, constraints, and desired outcome. Ask it to inspect before editing, preserve what works, and verify what it changes.</p></div>
+  <div><div class="eyebrow">A RELIABLE WORKFLOW</div><div class="workflow"><div class="step"><b>01</b><span>Understand the project and problem.</span></div><div class="step"><b>02</b><span>Set direction and criteria.</span></div><div class="step"><b>03</b><span>Implement a complete solution.</span></div><div class="step"><b>04</b><span>Test and inspect the diff.</span></div><div class="step"><b>05</b><span>Report evidence and limits.</span></div></div></div>
+ </section>
+ <section id="library">
+  <div class="library-head"><div><div class="eyebrow">02 / THE COLLECTION</div><h2>Ten areas of disciplined work.</h2><p>Choose a category or search the full library.</p></div><div class="filter-count" id="resultCount">100 PROMPTS</div></div>
+  <div id="categories"></div><div class="empty" id="empty">No prompts match that search.</div>
+ </section>
+ <footer class="footer"><span>YAZONIS — DESIGN & ENGINEERING NOTES</span><span>THINK CLEARLY. BUILD INTENTIONALLY. VERIFY EVERYTHING.</span></footer>
+</main>
+</div>
+<script>
+const data = [
+["Project Intelligence",[
+"Inspect the entire project before changing anything. Map its framework, entry points, routes, components, styles, data flow, dependencies, scripts, and conventions. Report the architecture and highest-risk areas before proposing edits.",
+"Identify the actual user problem behind this request. Separate symptoms, root causes, constraints, and assumptions. Ask only for information that is genuinely blocking; otherwise state reasonable assumptions and proceed.",
+"Trace the relevant feature from user interaction to rendered output and back through its data flow. Name the files and functions involved, then explain where the behavior is decided.",
+"Create a concise project brief from the repository itself: purpose, target users, core workflows, technical stack, design language, and current maturity. Treat existing implementation as evidence, not the README as unquestionable truth.",
+"Before editing, list what already works and must remain working. Identify public APIs, routes, persisted data, integrations, and user-facing behavior that could be affected.",
+"Compare the requested outcome with the current implementation. Produce a gap analysis ordered by user impact, not by how easy each change is to make.",
+"Check whether the requested capability already exists under another name or in another part of the project. Reuse it where appropriate instead of creating duplicate systems.",
+"Inspect dependency versions and existing APIs before choosing a library or pattern. Prefer installed, maintained capabilities over unnecessary new dependencies.",
+"Define observable acceptance criteria for the task. Each criterion must be testable through a user action, visible result, command, or measurable technical property.",
+"Give a short implementation plan with file-level scope, dependencies, risks, and verification steps. Do not start broad refactors when a targeted change solves the problem."
+]],
+["Creative Direction & Visual Design",[
+"Act as a senior digital art director. Translate the product’s purpose and audience into a distinctive visual direction: mood, hierarchy, typography, palette, spacing, imagery, and interaction principles. Avoid generic trend-driven styling.",
+"Study the visual language already present in the product. Preserve recognizable brand elements while correcting inconsistencies. Do not redesign for novelty alone.",
+"Build a deliberate color system with semantic roles for surfaces, text, borders, emphasis, states, and interaction. Check contrast and define light/dark behavior where relevant.",
+"Choose typography based on the product’s character and reading conditions. Establish a clear type scale, line lengths, weights, and responsive behavior; avoid excessive tracking and arbitrary font mixing.",
+"Design the page around one clear primary action. Establish hierarchy through scale, spacing, contrast, and placement rather than decorative labels or oversized cards.",
+"Use imagery only when it contributes meaning. Specify subject, crop, aspect ratio, lighting, and placement; never leave broken, random, or obviously placeholder assets in the finished interface.",
+"Create a coherent spacing and sizing system. Align content to a consistent grid and use a small set of intentional radii, border weights, and elevation levels.",
+"Review the design at realistic viewport sizes. Look for awkward whitespace, cramped controls, uneven alignment, inconsistent density, and hierarchy that collapses on smaller screens.",
+"Remove visual noise: redundant headings, decorative numbering, unnecessary gradients, generic icon tiles, excessive pills, and repeated containers. Keep only elements that improve comprehension or use.",
+"Explain the design rationale in terms of user goals and product identity. Every major visual decision should have a purpose that can be stated plainly."
+]],
+["Premium UI & Component Design",[
+"Design this screen as a production interface, not a concept mockup. Specify layout, component hierarchy, content, states, spacing, typography, and responsive behavior before implementation.",
+"Create a reusable component only when it represents a real repeated pattern. Keep one-off structures simple and avoid abstractions that make the interface harder to understand.",
+"Make every control visually communicate its role and state. Define default, hover, focus, active, disabled, loading, success, and error states where applicable.",
+"Replace browser-default-looking controls with accessible, product-consistent components while preserving expected keyboard behavior and native semantics.",
+"Use icons from one coherent icon set. Choose recognizable symbols, consistent stroke weight, and appropriate sizing; do not use emoji as a substitute for interface icons.",
+"Design empty, loading, error, and populated states as part of the component—not as afterthoughts. Explain what happened and give the user a useful next action.",
+"Use overlays, borders, and shadows with restraint. Establish depth through a consistent elevation system rather than stacking blur, glow, gradients, and shadows everywhere.",
+"Make forms easy to complete: clear labels, helpful constraints, inline validation, sensible grouping, and preserved input when errors occur.",
+"Review component density and touch targets. Controls must be easy to identify and operate without making the interface feel oversized or childish.",
+"Audit the finished screen for alignment, consistency, readability, and unnecessary decoration. Fix actual visual defects rather than adding more styling."
+]],
+["Frontend Implementation",[
+"Implement the approved design using the project’s existing framework, conventions, and architecture. Do not introduce a new stack or rewrite unrelated files.",
+"Build semantic, maintainable markup. Use the correct elements for navigation, buttons, forms, headings, lists, and landmarks; do not simulate semantics with generic containers.",
+"Separate concerns cleanly: presentation, state, data access, and domain logic should be understandable and testable without needless abstraction.",
+"Make interactions functional end to end. A control that looks clickable must perform its stated action, and every action must provide clear feedback.",
+"Use the existing routing approach. Preserve deep links, browser history, refresh behavior, and route-level loading or error handling.",
+"Handle asynchronous work explicitly: loading state, cancellation where appropriate, errors, empty responses, and success feedback. Never silently swallow failures.",
+"Keep state as close as practical to the components that own it. Avoid duplicated sources of truth and ensure derived UI updates consistently.",
+"Use design tokens or shared variables for repeated visual values. Avoid scattering near-identical colors, spacing values, and radii throughout the codebase.",
+"Ensure assets are optimized and referenced reliably. Use appropriate formats, dimensions, alt text, and loading behavior; remove unused or broken assets.",
+"After implementation, inspect the diff. Remove dead code, debug output, temporary hacks, accidental formatting churn, and unrelated changes."
+]],
+["Responsive Design & Accessibility",[
+"Audit the interface at narrow mobile, standard mobile, tablet, laptop, and wide desktop widths. Fix layout failures rather than hiding overflow with broad clipping.",
+"Use responsive layout primitives and content-driven breakpoints. Avoid designing only for a single screenshot width.",
+"Check text contrast against every surface and state. Meet WCAG AA contrast requirements for normal text and meaningful interface components.",
+"Make the full experience keyboard-operable. Provide logical tab order, visible focus, sensible escape behavior, and no keyboard traps.",
+"Use semantic labels and accessible names for controls. Ensure icon-only buttons have meaningful accessible labels and decorative icons are hidden from assistive technology.",
+"Respect reduced-motion preferences. Provide a usable reduced-motion experience without removing essential information or feedback.",
+"Ensure forms expose errors and instructions programmatically, not only through color or visual placement.",
+"Check zoom and text resizing. Content should remain usable at 200% zoom without loss of functionality or unintended horizontal scrolling.",
+"Review headings, landmarks, link purpose, image alternatives, and control relationships with a screen-reader-oriented audit.",
+"Test real interaction paths with keyboard and touch. Report specific failures and fix them before declaring accessibility complete."
+]],
+["Animation & Motion Design",[
+"Define a motion language for the product: duration ranges, easing, distance, scale, and which transitions deserve animation. Keep motion consistent and purposeful.",
+"Animate changes in state, not every element on the screen. Motion should clarify cause and effect, preserve spatial context, or provide feedback.",
+"Use restrained easing and timing. Avoid overshooting, excessive bounce, long delays, and movement that makes routine tasks feel slow.",
+"Design hover, focus, pressed, and selected feedback so the interface feels responsive without relying on motion alone.",
+"Use layout transitions carefully. Prevent surrounding content from jumping unexpectedly and preserve the user’s reading position.",
+"Ensure dialogs, menus, and popovers enter and exit predictably. Manage focus, dismissal, layering, and background interaction correctly.",
+"Respect prefers-reduced-motion and any in-product motion setting. Reduce nonessential movement while preserving state changes and usability.",
+"Keep animation performant. Prefer transform and opacity where suitable; avoid expensive layout or paint work on frequently updated elements.",
+"Check animation behavior on lower-powered devices and under CPU throttling. Provide a clear low-motion or low-performance fallback where needed.",
+"Review every animation in context. Remove motion that is decorative, distracting, inconsistent, or slower than an immediate state change."
+]],
+["Debugging & Problem Solving",[
+"Reproduce the reported issue before editing. Record the exact steps, expected result, actual result, environment, and relevant console or network errors.",
+"Trace the failure to its root cause. Do not patch the visible symptom if the underlying state, data, timing, or contract is incorrect.",
+"Form a testable hypothesis, make the smallest change that can confirm it, and verify whether the observed behavior changes.",
+"Inspect recent changes and the relevant execution path. Distinguish regressions from pre-existing behavior and unrelated warnings.",
+"Check boundary conditions: empty values, missing fields, invalid input, slow responses, repeated clicks, stale state, and interrupted requests.",
+"Use precise error handling. Preserve useful diagnostic information for developers while showing safe, actionable messages to users.",
+"Do not suppress warnings or disable checks just to get a clean terminal. Explain each warning and fix the underlying issue when it is in scope.",
+"Create a regression test for the failure when practical. The test should fail before the fix and pass after it.",
+"After fixing the issue, test nearby workflows that could share the same code path. Watch for regressions caused by the change.",
+"Summarize the root cause, files changed, verification performed, and any remaining uncertainty. Never claim a fix is verified if it was not tested."
+]],
+["Architecture & Code Quality",[
+"Evaluate the current architecture against the product’s actual scale and requirements. Recommend the smallest structural improvement that meaningfully reduces complexity.",
+"Keep modules cohesive and dependencies explicit. Avoid circular imports, hidden global state, and components that own unrelated responsibilities.",
+"Define clear interfaces between UI, domain logic, persistence, and external services. Validate data at boundaries rather than trusting assumptions.",
+"Use names that describe intent and domain meaning. Remove vague names, misleading comments, and abstractions that obscure what the code does.",
+"Handle configuration and secrets safely. Keep credentials out of source control and use the project’s established environment configuration.",
+"Review data persistence and migrations before changing schemas. Preserve existing records and provide a safe migration or rollback strategy.",
+"Use types to encode meaningful constraints. Avoid broad escape hatches such as any unless there is a documented reason and a narrow boundary.",
+"Reduce duplication when it represents the same rule or behavior. Do not force unrelated code into a shared abstraction merely because it looks similar.",
+"Document non-obvious decisions, contracts, and operational requirements. Do not add comments that simply narrate obvious syntax.",
+"Review the final diff for maintainability: complexity, coupling, duplicated logic, compatibility, security boundaries, and unnecessary dependencies."
+]],
+["Performance, Testing & Reliability",[
+"Establish a baseline before optimizing. Measure the relevant user journey and identify the actual bottleneck instead of guessing.",
+"Audit bundle size and dependency cost. Remove unused packages and code, split expensive routes where appropriate, and avoid shipping unnecessary JavaScript.",
+"Optimize images and fonts for real devices. Use suitable dimensions, modern formats, lazy loading where appropriate, and avoid layout shifts.",
+"Check rendering performance for avoidable re-renders, expensive calculations, large lists, and unstable props. Optimize only where measurement supports it.",
+"Test core user journeys from the user’s perspective. Cover the happy path and the most consequential failure paths.",
+"Add unit tests for domain logic and edge cases, integration tests for important boundaries, and end-to-end tests for critical workflows where practical.",
+"Verify the production build, not only the development server. Check environment variables, routing, asset paths, and deployment-specific behavior.",
+"Test network failure, slow responses, expired sessions, and service unavailability. The product should fail clearly and recover safely.",
+"Check security-sensitive boundaries: authorization, input validation, output encoding, secret handling, and access to user-owned data.",
+"Report measurable results honestly: commands run, tests passed or failed, build status, performance observations, and what was not verified."
+]],
+["Creative Problem Solving & Professional Execution",[
+"Challenge the brief constructively. Identify contradictions, unnecessary requirements, and simpler ways to achieve the underlying user outcome.",
+"Generate three genuinely different solution directions before choosing one when the task is exploratory. Compare trade-offs, feasibility, and product fit.",
+"Prioritize by user value, severity, confidence, and implementation cost. Do not confuse visual novelty or technical complexity with product quality.",
+"Look for the overlooked failure case: what happens when the user makes a mistake, has no data, loses connectivity, returns later, or uses an older device?",
+"Treat copy as interface design. Make labels, instructions, errors, and confirmations concise, specific, and understandable without internal jargon.",
+"Use realistic content and data during implementation. Avoid lorem ipsum, fake testimonials, invented metrics, and placeholder assets in a deliverable presented as finished.",
+"Review the product as a first-time user. Can someone understand what it does, where to start, what happened, and what to do next without explanation?",
+"Make trade-offs explicit. If time or scope prevents a full solution, deliver the highest-value complete slice and document what remains.",
+"Perform a final professional review: visual quality, behavior, responsiveness, accessibility, code health, performance, and deployment readiness.",
+"Deliver with evidence. State exactly what changed, where it changed, how it was tested, what remains incomplete, and any action required from the user."
+]]
+];
+const nav=document.getElementById('sideNav'), root=document.getElementById('categories');
+let all=[];
+data.forEach((cat,i)=>{
+ const id='category-'+(i+1), number=String(i+1).padStart(2,'0');
+ const a=document.createElement('a');a.href='#'+id;a.innerHTML='<span class="nav-num">'+number+'</span><span>'+cat[0]+'</span>';nav.appendChild(a);
+ const section=document.createElement('section');section.className='category';section.id=id;section.dataset.category=cat[0];
+ const head=document.createElement('div');head.className='cat-head';head.innerHTML='<div class="cat-no">'+number+'</div><div><h3 class="cat-title">'+cat[0]+'</h3><p class="cat-desc">A practical framework for stronger decisions and execution.</p></div><div class="cat-count">10 PROMPTS</div>';
+ const grid=document.createElement('div');grid.className='prompts';
+ cat[1].forEach((txt,j)=>{
+  const n=i*10+j+1;all.push(txt);
+  const card=document.createElement('article');card.className='prompt';card.dataset.text=txt.toLowerCase();
+  const top=document.createElement('div');top.className='prompt-top';
+  const idEl=document.createElement('span');idEl.className='prompt-id';idEl.textContent='PROMPT '+String(n).padStart(3,'0');
+  const copy=document.createElement('button');copy.className='copy';copy.type='button';copy.textContent='COPY ↗';copy.setAttribute('aria-label','Copy prompt '+n);
+  copy.addEventListener('click',async()=>{await navigator.clipboard.writeText(txt);copy.textContent='COPIED ✓';card.classList.add('copied');setTimeout(()=>{copy.textContent='COPY ↗';card.classList.remove('copied')},1300)});
+  top.append(idEl,copy);const p=document.createElement('p');p.textContent=txt;card.append(top,p);grid.appendChild(card);
+ });
+ section.append(head,grid);root.appendChild(section);
+});
+const search=document.getElementById('search'), empty=document.getElementById('empty');
+function filter(){const q=search.value.trim().toLowerCase();let shown=0;document.querySelectorAll('.prompt').forEach(card=>{const ok=!q||card.dataset.text.includes(q);card.style.display=ok?'flex':'none';if(ok)shown++});document.querySelectorAll('.category').forEach(s=>{s.style.display=s.querySelectorAll('.prompt:not([style*="display: none"])').length?'block':'none'});document.getElementById('resultCount').textContent=shown+' PROMPTS';empty.style.display=shown?'none':'block'}
+search.addEventListener('input',filter);
+document.getElementById('copyAll').addEventListener('click',async()=>{const text= data.map((c,i)=>'CATEGORY '+String(i+1).padStart(2,'0')+' — '+c[0]+'\n\n'+c[1].map((p,j)=>'PROMPT '+String(i*10+j+1).padStart(3,'0')+'\n'+p).join('\n\n')).join('\n\n');await navigator.clipboard.writeText(text);const b=document.getElementById('copyAll');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy all',1400)});
+const links=[...nav.querySelectorAll('a')], sections=[...document.querySelectorAll('.category')];
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{rootMargin:'-25% 0px -65% 0px'});sections.forEach(s=>observer.observe(s));
+</script>
+</body>
+</html>
